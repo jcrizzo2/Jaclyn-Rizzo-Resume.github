@@ -13,6 +13,11 @@ University of Illinois Urbana-Champaign
 
 This team project with PAHO showcases an end-to-end ML system for predicting shipping costs, covering data preprocessing, model training, and deployment in a functional web app. The first link provides the project overview and prototype, while the second link includes the full codebase with detailed explanations.
 
+## NFL Fourth-Down Conversion Prediction & Game Strategy Analytics
+[View Project & Python Implementation](https://github.com/jcrizzo2/Jaclyn-Rizzo-Resume.github/blob/main/NFL-Fourth-Down-Prediction Project.ipynb)
+
+This project leverages machine learning and historical NFL play-by-play data to predict fourth-down conversion probabilities based on situational, team, and play-level performance metrics. By analyzing factors that influence offensive success, the project demonstrates how predictive analytics can support strategic coaching decisions and in-game risk assessment.
+
 ## Credit Card Fraud Detection Using Machine Learning
 [View Python Notebook & Code](https://github.com/jcrizzo2/Jaclyn-Rizzo-Resume.github/blob/main/lab-03.ipynb)
 
